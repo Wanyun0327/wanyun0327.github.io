@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wanyun Xie is a PhD candidate at EPFL researching data-centric methods and optimization for efficient foundation model training.">
+  <meta name="theme-color" content="#f4f7fb">
+  <title>Wanyun Xie | Machine Learning Research</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#about">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top">Wanyun Xie</a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="assets/wanyun-xie-cv.pdf">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="shell hero" id="about" aria-labelledby="name" tabindex="-1">
+      <div class="hero-copy">
+        <p class="eyebrow">Machine learning research</p>
+        <h1 id="name">Wanyun Xie</h1>
+        <p class="hero-lead">I develop methods for training foundation models more efficiently.</p>
+        <p class="hero-bio">I’m a PhD candidate in the <a href="https://www.epfl.ch/labs/lions/people/phds/wanyun-xie-phd/">LIONS lab at EPFL</a>, advised by <a href="https://people.epfl.ch/volkan.cevher?lang=en">Volkan Cevher</a>. My research focuses on choosing and mixing training data for language and vision-language models, and on designing better optimizers for deep learning.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="assets/wanyun-xie-cv.pdf">View CV <span class="file-type">PDF</span></a>
+          <a class="button button-secondary" href="mailto:wanyun.xie@epfl.ch">Email me</a>
+        </div>
+        <p class="availability"><span aria-hidden="true"></span> Open to postdoctoral and industry research roles</p>
+      </div>
+
+      <figure class="portrait">
+        <img src="assets/wanyun-xie.webp" alt="Wanyun Xie" width="760" height="759" fetchpriority="high">
+        <figcaption>Lausanne, Switzerland</figcaption>
+      </figure>
+    </section>
+
+    <section class="research section-band" id="research" aria-labelledby="research-heading">
+      <div class="shell section-grid">
+        <div class="section-intro">
+          <h2 id="research-heading">Selected research</h2>
+          <p>Data mixtures and optimization for large-scale model training.</p>
+          <a class="text-link" href="https://dblp.org/pid/207/6664.html">Publication record <span class="sr-only">on DBLP</span></a>
+        </div>
+
+        <div class="paper-list">
+          <article class="paper">
+            <p class="paper-venue">NeurIPS 2026</p>
+            <h3>Optimistic Dual Averaging Unifies Modern Optimizers</h3>
+            <p class="authors">Thomas Pethick, <strong>Wanyun Xie</strong>, Roman Machacek, Volkan Cevher</p>
+            <p>Connects optimizers such as Muon and Lion through a common framework and derives a wrapper that removes the need to tune weight decay.</p>
+            <ul class="paper-links" aria-label="SODA resources">
+              <li><a href="https://arxiv.org/abs/2605.11172" aria-label="Read the SODA paper">Paper</a></li>
+              <li><a href="https://github.com/tmpethick/soda_code" aria-label="View the SODA code">Code</a></li>
+            </ul>
+          </article>
+
+          <article class="paper">
+            <p class="paper-venue">DATA-FM at ICLR 2026 · Oral</p>
+            <h3>MaD-Mix: Multi-Modal Data Mixtures via Latent Space Coupling for Vision-Language Model Training</h3>
+            <p class="authors"><strong>Wanyun Xie</strong>, Francesco Tonin, Volkan Cevher</p>
+            <p>Designs training mixtures for vision-language models across image, video, and text domains, including data sources with missing modalities.</p>
+            <ul class="paper-links" aria-label="MaD-Mix resources">
+              <li><a href="https://arxiv.org/abs/2602.07790" aria-label="Read the MaD-Mix paper">Paper</a></li>
+            </ul>
+          </article>
+
+          <article class="paper">
+            <p class="paper-venue">NeurIPS 2025 · Oral</p>
+            <h3>Generalized Gradient Norm Clipping &amp; Non-Euclidean (<i>L</i><sub>0</sub>, <i>L</i><sub>1</sub>)-Smoothness</h3>
+            <p class="authors">Thomas Pethick*, <strong>Wanyun Xie*</strong>, Mete Erdogan, Kimon Antonakopoulos, Tony Silveti-Falls, Volkan Cevher <span class="contribution">(* equal contribution)</span></p>
+            <p>Generalizes gradient clipping to different geometries and uses the resulting framework to develop clipped optimizers for deep learning.</p>
+            <ul class="paper-links" aria-label="Clipped Scion resources">
+              <li><a href="https://arxiv.org/abs/2506.01913" aria-label="Read the generalized gradient clipping paper">Paper</a></li>
+              <li><a href="https://github.com/LIONS-EPFL/ClippedScion" aria-label="View the Clipped Scion code">Code</a></li>
+            </ul>
+          </article>
+
+          <article class="paper">
+            <p class="paper-venue">ICML 2025</p>
+            <h3>Chameleon: A Flexible Data-Mixing Framework for Language Model Pretraining and Finetuning</h3>
+            <p class="authors"><strong>Wanyun Xie</strong>, Francesco Tonin, Volkan Cevher</p>
+            <p>Uses leverage scores on domain embeddings to estimate data weights and adapt them to new data without retraining a proxy model.</p>
+            <ul class="paper-links" aria-label="Chameleon resources">
+              <li><a href="https://proceedings.mlr.press/v267/xie25i.html" aria-label="Read the Chameleon paper">Paper</a></li>
+              <li><a href="https://github.com/LIONS-EPFL/Chameleon" aria-label="View the Chameleon code">Code</a></li>
+            </ul>
+          </article>
+
+          <article class="paper">
+            <p class="paper-venue">NeurIPS 2024</p>
+            <h3>SAMPa: Sharpness-Aware Minimization Parallelized</h3>
+            <p class="authors"><strong>Wanyun Xie</strong>, Thomas Pethick, Volkan Cevher</p>
+            <p>Parallelizes sharpness-aware training and establishes convergence guarantees with fixed perturbation sizes.</p>
+            <ul class="paper-links" aria-label="SAMPa resources">
+              <li><a href="https://papers.nips.cc/paper_files/paper/2024/hash/5bf2b802e24106064dc547ae9283bb0c-Abstract-Conference.html" aria-label="Read the SAMPa paper">Paper</a></li>
+              <li><a href="https://github.com/LIONS-EPFL/SAMPa" aria-label="View the SAMPa code">Code</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section-grid experience" id="experience" aria-labelledby="experience-heading">
+      <div class="section-intro">
+        <h2 id="experience-heading">Experience</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <p class="time">Oct 2025 – Feb 2026</p>
+          <h3>Applied Scientist Intern, Amazon AGI</h3>
+          <p>On the pretraining team, I extended Chameleon for data curation and integrated the approach into a large-scale model training pipeline.</p>
+        </li>
+        <li>
+          <p class="time">Mar 2023 – Present</p>
+          <h3>PhD Candidate, EPFL</h3>
+          <p>Laboratory for Information and Inference Systems. Swiss AI Initiative EPFL PhD Fellow in 2025 and 2026.</p>
+        </li>
+        <li>
+          <p class="time">2022</p>
+          <h3>MSc in Communication Systems, KTH</h3>
+          <p>Internetworking track. My master’s project studied game-theoretic methods for robust federated learning.</p>
+        </li>
+        <li>
+          <p class="time">2021</p>
+          <h3>BEng in Information Science and Engineering, Southeast University</h3>
+        </li>
+      </ol>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="shell contact-inner">
+        <div>
+          <h2 id="contact-heading">Get in touch</h2>
+          <p>I’d be happy to discuss postdoctoral opportunities, industry research roles, and research collaborations.</p>
+        </div>
+        <div class="contact-links">
+          <a class="contact-email" href="mailto:wanyun.xie@epfl.ch">wanyun.xie@epfl.ch</a>
+          <ul class="paper-links" aria-label="Professional profiles and CV">
+            <li><a href="https://github.com/Wanyun0327">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/wanyun-xie-71a287210/">LinkedIn</a></li>
+            <li><a href="https://people.epfl.ch/wanyun.xie?lang=en">EPFL</a></li>
+            <li><a href="assets/wanyun-xie-cv.pdf">CV <span class="sr-only">(PDF)</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <span>Wanyun Xie</span>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
